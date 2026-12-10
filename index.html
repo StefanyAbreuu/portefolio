@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maria Stefany | Meu Portfólio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #f8f3ff;
+            color: #665477;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        header {
+            background: #e9d9ff;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        header h2 {
+            color: #8e67bd;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #73568f;
+            margin-left: 20px;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #b58be8;
+        }
+
+        .inicio {
+            min-height: 85vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .inicio-conteudo {
+            max-width: 700px;
+            animation: aparecer 1.2s ease;
+        }
+
+        .inicio h1 {
+            font-size: clamp(38px, 7vw, 65px);
+            color: #9a72ca;
+            margin-bottom: 15px;
+        }
+
+        .inicio p {
+            font-size: 17px;
+            line-height: 1.8;
+            color: #806d91;
+        }
+
+        .destaque {
+            color: #a77bd6;
+            font-weight: 600;
+        }
+
+        .botao {
+            display: inline-block;
+            margin-top: 25px;
+            background: #b994e5;
+            color: white;
+            padding: 13px 28px;
+            border-radius: 30px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .botao:hover {
+            background: #9669c8;
+            transform: translateY(-4px);
+        }
+
+        section {
+            padding: 75px 8%;
+            text-align: center;
+        }
+
+        section h2 {
+            font-size: 30px;
+            color: #9870c3;
+            margin-bottom: 35px;
+        }
+
+        .sobre {
+            background: #eee3fc;
+        }
+
+        .sobre p {
+            max-width: 750px;
+            margin: auto;
+            line-height: 2;
+            font-size: 16px;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px 25px;
+            width: 250px;
+            border-radius: 22px;
+            box-shadow: 0 8px 25px #b99bd522;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 30px #a77bd644;
+        }
+
+        .card .emoji {
+            font-size: 38px;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            color: #a17acb;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        .contato {
+            background: #eee3fc;
+        }
+
+        footer {
+            background: #dfcbf7;
+            padding: 25px;
+            text-align: center;
+            color: #73568f;
+            font-size: 13px;
+        }
+
+        @keyframes aparecer {
+            from {
+                opacity: 0;
+                transform: translateY(25px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 600px) {
+            header {
+                justify-content: center;
+                text-align: center;
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+
+            section {
+                padding: 55px 6%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>♡ Maria Stefany</h2>
+
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#sobre">Sobre mim</a>
+            <a href="#qualidades">Qualidades</a>
+            <a href="#contato">Final</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="inicio" id="inicio">
+            <div class="inicio-conteudo">
+                <h1>Olá, eu sou Maria Stefany! ♡</h1>
+
+                <p>
+                    Seja bem-vindo(a) ao meu cantinho!
+                    Sou estudante, tenho muita personalidade
+                    e estou sempre pronta para aprender coisas novas.
+                    <br>
+                    <span class="destaque">Um pouquinho sobre mim, meu mundo e minhas habilidades!</span>
+                </p>
+
+                <a href="#sobre" class="botao">Conheça-me ♡</a>
+            </div>
+        </section>
+
+        <section class="sobre" id="sobre">
+            <h2>୨୧ Sobre mim</h2>
+
+            <p>
+                Meu nome é <strong>Maria Stefany</strong> e sou
+                estudante da <strong>EP Deputado Roberto Mesquita</strong>.
+                Estou em constante aprendizado, gosto de descobrir
+                coisas novas e acredito que cada experiência é uma
+                oportunidade de evoluir.
+                Este portfólio é um pequeno espaço para apresentar
+                um pouquinho de quem eu sou!
+            </p>
+        </section>
+
+        <section id="qualidades">
+            <h2>✧ Minhas habilidades ✧</h2>
+
+            <div class="cards">
+
+                <div class="card">
+                    <div class="emoji">🤖</div>
+                    <h3>ChatGPT Expert</h3>
+                    <p>
+                        Sei usar o ChatGPT como ninguém!
+                        Minha criatividade e minha inteligência
+                        artificial são uma dupla imbatível.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <div class="emoji">💤</div>
+                    <h3>Dormir</h3>
+                    <p>
+                        Especialista em descansar.
+                        Transformo qualquer oportunidade
+                        em um momento perfeito para tirar um cochilo.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <div class="emoji">🎮</div>
+                    <h3>Free Fire</h3>
+                    <p>
+                        Jogadora de Free Fire!
+                        Estratégia, diversão e muita emoção
+                        fazem parte das minhas partidas.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="contato" id="contato">
+            <h2>♡ Obrigada pela visita!</h2>
+
+            <p>
+                Esse foi um pouquinho sobre mim.
+                Espero que tenha gostado de conhecer meu universo!
+            </p>
+
+            <a href="#inicio" class="botao">Voltar ao início ↑</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>Feito com ♡ por Maria Stefany | 2026</p>
+    </footer>
+
+</body>
+</html>
